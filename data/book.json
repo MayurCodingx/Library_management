@@ -1,0 +1,98 @@
+[
+    {
+        "id": 41,
+        "title": "to kill a mockingbird",
+        "author": "harper lee",
+        "about": [
+            "Set in Maycomb, Alabama, during the Great Depression.",
+            "Follows a young girl named Scout Finch growing up.",
+            "Her father, Atticus Finch, is a principled small-town lawyer",
+            "Atticus is appointed to defend Tom Robinson, a Black man.",
+            "Tom is falsely accused of raping a white woman.",
+            "The town's deep-rooted racial prejudice surfaces during the trial."
+        ],
+        "available": true,
+        "borrowed_by": null
+    },
+    {
+        "id": 69,
+        "title": "1984",
+        "author": "george orwell",
+        "about": [
+            "Set in a dystopian, terrifyingly totalitarian future society called Oceania.",
+            "The totalitarian state is ruthlessly ruled by the omnipresent Big Brother.",
+            "Citizens are subjected to constant surveillance via invasive telescreens.",
+            "Winston Smith is a low-ranking party worker who secretly rebels.",
+            "He works rewriting historical records to match current government propaganda."
+        ],
+        "available": true,
+        "borrowed_by": null
+    },
+    {
+        "id": 40,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "about": [
+            "Set on prosperous Long Island during the roaring Jazz Age.",
+            "Narrated by Nick Carraway, a quiet young bond salesman.",
+            "Nick moves next door to the mysterious millionaire Jay Gatsby.",
+            "Gatsby throws extravagant, decadent weekly parties for high society.He secretly hosts these parties to attract his lost love, Daisy."
+        ],
+        "available": true,
+        "borrowed_by": null
+    },
+    {
+        "id": 81,
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "about": [
+            "Follows Bilbo Baggins, a quiet and comfort-loving hobbit.",
+            "He lives a peaceful life in his cozy Shire home.",
+            "The powerful wizard Gandalf unexpectedly disrupts his quiet routine.",
+            "Bilbo is recruited to join a company of thirteen dwarves.",
+            "Smaug is a terrifying, fierce dragon living in Lonely Mountain.",
+            "Along the journey, Bilbo encounters goblins, trolls, and elves."
+        ],
+        "available": true,
+        "borrowed_by": null
+    },
+    {
+        "id": 71,
+        "title": " Brave New World",
+        "author": "Aldous Huxley",
+        "about": [
+            "Set in a highly futuristic, strictly controlled global World State.",
+            "Citizens are engineered in test tubes into fixed social castes.",
+            "Society outlaws natural birth, traditional families, and individual thinking.",
+            "He visits a Savage Reservation outside the civilized world's borders.",
+            "The clash of ideals drives John to a tragic end."
+        ],
+        "available": true,
+        "borrowed_by": null
+    },
+    {
+        "id": 52,
+        "title": "power",
+        "author": "baomi alderman",
+        "about": [
+            "power comes from self control"
+        ],
+        "available": true,
+        "borrowed_by": null
+    },
+    {
+        "id": 78,
+        "title": "Lord of the Flies",
+        "author": " William Golding",
+        "about": [
+            "A British plane crashes on a deserted, uninhabited tropical island.",
+            "The only survivors are a group of young schoolboys.",
+            "They initially elect a charismatic boy named Ralph as leader.",
+            "Jack eventually forms a separate, violent faction of savage hunters.",
+            "The boys abandon civilization, morals, and civilized behavior entirely.",
+            "Ralph is hunted down just as a navy ship arrives."
+        ],
+        "available": false,
+        "borrowed_by": "mike"
+    }
+]

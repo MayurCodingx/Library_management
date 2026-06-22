@@ -1,0 +1,20 @@
+[
+    {
+        "name": "mike",
+        "password": "123",
+        "borrowed_book": [],
+        "view book": [],
+        "My book": [
+            "rich dad poor dad"
+        ]
+    },
+    {
+        "name": "bob",
+        "password": "402",
+        "borrowed_book": [],
+        "view book": [],
+        "My book": [
+            "batman comic"
+        ]
+    }
+]
