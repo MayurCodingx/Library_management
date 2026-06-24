@@ -268,4 +268,6 @@ def remove_user():
               json.dump(rem_user, file, indent=4) 
             print(f"{input_user} has been removed from library!")
           break
-2
+     else:
+        print("invalid user name!,try again")
+        continue    
