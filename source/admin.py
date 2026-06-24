@@ -256,5 +256,16 @@ def remove_user():
            rem_user.remove(user)    
            break
      if found == True:
-          print(f"here is data of '{input_user}': ".title())
-          return
+          print(f"here is data of '{input_user}': \n".title())
+          print(f"\n\tName: {user['name']}")
+          print(f"\tPassword: {user['password']}")   
+          print(f"\tbooks: {user['My book']}".title())   
+          print(f"\tborrowed books: {user['borrowed_book']}\n") 
+          
+          conform_input = input("do you want to delete this account? (or 'n' for cancel) ".title())
+          if conform_input == 'y':
+            with open(file_path, "w") as file:
+              json.dump(rem_user, file, indent=4) 
+            print(f"{input_user} has been removed from library!")
+          break
+2
